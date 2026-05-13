@@ -1,0 +1,767 @@
+:root{
+  --blue:#6d7fb7;
+  --cream:#f8f5ef;
+  --line:#ece7dc;
+  --text:#4b4b4b;
+  --accent:#8ea0d6;
+  --yellow:#f6edc7;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--blue);
+  font-family:'Cormorant Garamond', serif;
+  overflow-x:hidden;
+  color:var(--text);
+}
+
+/* =========================
+SECTION
+========================= */
+
+.hero-section{
+  min-height:100vh;
+  position:relative;
+  padding:90px 20px 80px;
+}
+
+/* =========================
+FRAME
+========================= */
+
+.custom-frame{
+  position:absolute;
+  inset:20px;
+  border:5px solid rgba(255,255,255,0.9);
+  border-radius:12px;
+  pointer-events:none;
+}
+
+.custom-frame::before{
+  content:"";
+  position:absolute;
+  width:100px;
+  height:40px;
+  background:var(--blue);
+  top:-20px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+/* =========================
+TITLE
+========================= */
+
+.hero-top{
+  margin-bottom:75px;
+}
+
+.hero-top h1{
+  font-family:'Marck Script', cursive;
+  color:white;
+  font-size:84px;
+  line-height:1;
+  font-weight:400;
+  text-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero-top p{
+  color:white;
+  font-size:22px;
+  letter-spacing:6px;
+  text-transform:uppercase;
+  margin-top:22px;
+  opacity:0.95;
+}
+
+/* =========================
+LAYOUT
+========================= */
+
+.invitation-layout{
+  gap:35px;
+}
+
+/* =========================
+CARD
+========================= */
+
+.invitation-card{
+  display:flex;
+}
+
+.inner-card{
+  background:var(--cream);
+  width:100%;
+  padding:35px 28px;
+  position:relative;
+  border-radius:6px;
+  overflow:hidden;
+
+  box-shadow:
+  0 20px 50px rgba(0,0,0,0.18);
+
+  transition:0.5s ease;
+}
+
+.inner-card:hover{
+  transform:translateY(-8px);
+}
+
+/* =========================
+LEFT CARD
+========================= */
+
+.names{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.names h2{
+  font-family:'Marck Script', cursive;
+  color:var(--blue);
+  font-size:54px;
+  line-height:1;
+}
+
+.names p{
+  margin-top:12px;
+  letter-spacing:3px;
+  font-size:18px;
+}
+
+.couple-photo{
+  margin-bottom:35px;
+  overflow:hidden;
+  border-radius:4px;
+}
+
+.couple-photo img{
+  width:100%;
+  height:280px;
+  object-fit:cover;
+  transition:1s ease;
+}
+
+.couple-photo:hover img{
+  transform:scale(1.05);
+}
+
+.welcome-text{
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.welcome-text h3{
+  font-family:'Marck Script', cursive;
+  color:var(--blue);
+  font-size:42px;
+  margin-bottom:18px;
+}
+
+.welcome-text p{
+  font-size:24px;
+  line-height:1.5;
+}
+
+.venue-box{
+  text-align:center;
+}
+
+.venue-box h4{
+  color:var(--blue);
+  font-size:30px;
+  margin-bottom:12px;
+  font-weight:600;
+}
+
+.venue-box p{
+  font-size:24px;
+  line-height:1.5;
+}
+
+/* =========================
+CENTER CARD
+========================= */
+
+.striped{
+  background:
+  repeating-linear-gradient(
+    to right,
+    var(--cream),
+    var(--cream) 35px,
+    var(--yellow) 35px,
+    var(--yellow) 70px
+  );
+}
+
+.center-card .inner-card{
+  border:2px solid #90a1d0;
+}
+
+.timeline{
+  text-align:center;
+  padding-top:10px;
+}
+
+.timeline-item{
+  margin-bottom:38px;
+  position:relative;
+}
+
+.timeline-item::after{
+  content:"";
+  width:2px;
+  height:28px;
+  background:#d8d8d8;
+  position:absolute;
+  left:50%;
+  bottom:-32px;
+  transform:translateX(-50%);
+}
+
+.timeline-item:last-child::after{
+  display:none;
+}
+
+.timeline-item span{
+  display:block;
+  color:var(--blue);
+  font-size:42px;
+  font-weight:600;
+}
+
+.timeline-item p{
+  font-size:24px;
+  margin-top:4px;
+}
+
+.dress-code{
+  text-align:center;
+  margin-top:50px;
+}
+
+.dress-code h3{
+  font-family:'Marck Script', cursive;
+  color:var(--blue);
+  font-size:42px;
+  margin-bottom:24px;
+}
+
+.colors{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+}
+
+.colors span{
+  width:52px;
+  height:18px;
+  border-radius:30px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.c1{background:#f5e7d8;}
+.c2{background:#d6d9c2;}
+.c3{background:#adb7d4;}
+.c4{background:#f0e3b7;}
+.c5{background:#d9d9d9;}
+
+/* =========================
+COUNTDOWN
+========================= */
+
+.countdown-wrapper{
+  text-align:center;
+  margin-top:60px;
+}
+
+.countdown-wrapper h3{
+  font-family:'Marck Script', cursive;
+  color:var(--blue);
+  font-size:42px;
+  margin-bottom:28px;
+}
+
+.countdown{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.countdown div{
+  background:white;
+  width:95px;
+  height:95px;
+  border-radius:50%;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+
+  box-shadow:
+  0 12px 30px rgba(0,0,0,0.08);
+
+  transition:0.4s ease;
+}
+
+.countdown div:hover{
+  transform:translateY(-4px);
+}
+
+.countdown span{
+  font-size:30px;
+  color:var(--blue);
+  font-weight:600;
+}
+
+.countdown p{
+  margin-top:3px;
+  font-size:14px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+/* =========================
+RIGHT CARD
+========================= */
+
+.rsvp-section{
+  text-align:center;
+}
+
+.rsvp-section h3{
+  font-family:'Marck Script', cursive;
+  color:var(--blue);
+  font-size:44px;
+  margin-bottom:14px;
+}
+
+.rsvp-section p{
+  font-size:21px;
+  margin-bottom:30px;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+input,
+textarea{
+  border:none;
+  border-bottom:1px solid #cfcfcf;
+  background:transparent;
+  padding:14px 5px;
+  font-size:18px;
+  outline:none;
+  font-family:'Cormorant Garamond', serif;
+  transition:0.3s ease;
+}
+
+input:focus,
+textarea:focus{
+  border-color:var(--blue);
+}
+
+textarea{
+  resize:none;
+  height:100px;
+}
+
+button{
+  border:none;
+  background:var(--blue);
+  color:white;
+  padding:15px;
+  border-radius:50px;
+  margin-top:10px;
+  font-size:18px;
+  transition:0.4s ease;
+  cursor:pointer;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  background:#6072ab;
+}
+
+.contacts{
+  text-align:center;
+  margin-top:55px;
+}
+
+.contacts h4{
+  font-family:'Marck Script', cursive;
+  color:var(--blue);
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.contacts p{
+  font-size:21px;
+  line-height:1.5;
+}
+
+.phones{
+  margin-top:28px;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.phones strong{
+  display:block;
+  color:var(--blue);
+  font-size:24px;
+  margin-bottom:5px;
+}
+
+.phones span{
+  font-size:18px;
+}
+
+.footer-card{
+  position:relative;
+  margin-top:50px;
+  overflow:hidden;
+  border-radius:4px;
+}
+
+.footer-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  transition:1s ease;
+}
+
+.footer-card:hover img{
+  transform:scale(1.06);
+}
+
+.overlay-text{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:white;
+  font-family:'Marck Script', cursive;
+  font-size:56px;
+
+  background:rgba(0,0,0,0.2);
+}
+
+/* =========================
+MUSIC BUTTON
+========================= */
+
+.music-btn{
+  position:fixed;
+  top:28px;
+  right:28px;
+
+  width:62px;
+  height:62px;
+
+  border-radius:50%;
+  border:none;
+
+  background:white;
+  color:var(--blue);
+
+  font-size:26px;
+  cursor:pointer;
+
+  z-index:999;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.18);
+
+  transition:0.4s ease;
+}
+
+.music-btn:hover{
+  transform:scale(1.08);
+}
+
+/* ===================================
+TABLET
+=================================== */
+
+@media(max-width:991px){
+
+  .hero-top{
+    margin-bottom:55px;
+  }
+
+  .hero-top h1{
+    font-size:60px;
+  }
+
+  .invitation-layout{
+    gap:28px;
+  }
+
+}
+
+/* ===================================
+MOBILE VERSION
+=================================== */
+
+@media(max-width:768px){
+
+  body{
+    overflow-x:hidden;
+  }
+
+  .hero-section{
+    padding:55px 14px 60px;
+  }
+
+  .custom-frame{
+    inset:10px;
+    border-width:3px;
+  }
+
+  .custom-frame::before{
+    width:70px;
+    height:28px;
+    top:-14px;
+  }
+
+  .hero-top{
+    margin-bottom:35px;
+  }
+
+  .hero-top h1{
+    font-size:42px;
+    line-height:1.15;
+  }
+
+  .hero-top p{
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:14px;
+  }
+
+  .invitation-layout{
+    gap:20px;
+  }
+
+  .invitation-card{
+    width:100%;
+    padding:0;
+  }
+
+  .inner-card{
+    padding:24px 18px;
+    border-radius:10px;
+  }
+
+  .names{
+    margin-bottom:22px;
+  }
+
+  .names h2{
+    font-size:38px;
+  }
+
+  .names p{
+    font-size:15px;
+    letter-spacing:2px;
+  }
+
+  .couple-photo img{
+    height:220px;
+  }
+
+  .footer-card img{
+    height:220px;
+  }
+
+  .welcome-text{
+    margin-bottom:32px;
+  }
+
+  .welcome-text h3,
+  .dress-code h3,
+  .rsvp-section h3,
+  .countdown-wrapper h3,
+  .contacts h4{
+    font-size:34px;
+  }
+
+  .welcome-text p,
+  .venue-box p,
+  .timeline-item p,
+  .contacts p,
+  .rsvp-section p{
+    font-size:20px;
+    line-height:1.45;
+  }
+
+  .venue-box h4{
+    font-size:26px;
+  }
+
+  .timeline-item{
+    margin-bottom:30px;
+  }
+
+  .timeline-item span{
+    font-size:34px;
+  }
+
+  .timeline-item::after{
+    height:20px;
+    bottom:-24px;
+  }
+
+  .colors{
+    gap:8px;
+    flex-wrap:wrap;
+  }
+
+  .colors span{
+    width:40px;
+    height:14px;
+  }
+
+  .countdown{
+    gap:10px;
+  }
+
+  .countdown div{
+    width:78px;
+    height:78px;
+  }
+
+  .countdown span{
+    font-size:22px;
+  }
+
+  .countdown p{
+    font-size:11px;
+  }
+
+  form{
+    gap:12px;
+  }
+
+  input,
+  textarea{
+    font-size:17px;
+    padding:12px 4px;
+  }
+
+  textarea{
+    height:85px;
+  }
+
+  button{
+    padding:13px;
+    font-size:17px;
+  }
+
+  .phones{
+    flex-direction:column;
+    gap:18px;
+    align-items:center;
+  }
+
+  .phones strong{
+    font-size:22px;
+  }
+
+  .phones span{
+    font-size:17px;
+  }
+
+  .overlay-text{
+    font-size:40px;
+    text-align:center;
+    padding:20px;
+  }
+
+  .music-btn{
+    width:54px;
+    height:54px;
+    top:18px;
+    right:18px;
+    font-size:22px;
+  }
+
+}
+
+/* ===================================
+SMALL MOBILE
+=================================== */
+
+@media(max-width:480px){
+
+  .hero-top h1{
+    font-size:34px;
+  }
+
+  .hero-top p{
+    font-size:10px;
+    letter-spacing:2px;
+  }
+
+  .names h2{
+    font-size:32px;
+  }
+
+  .welcome-text h3,
+  .dress-code h3,
+  .rsvp-section h3,
+  .countdown-wrapper h3,
+  .contacts h4{
+    font-size:30px;
+  }
+
+  .welcome-text p,
+  .venue-box p,
+  .timeline-item p,
+  .contacts p,
+  .rsvp-section p{
+    font-size:18px;
+  }
+
+  .timeline-item span{
+    font-size:30px;
+  }
+
+  .countdown div{
+    width:72px;
+    height:72px;
+  }
+
+  .countdown span{
+    font-size:20px;
+  }
+
+  .couple-photo img,
+  .footer-card img{
+    height:200px;
+  }
+
+  .overlay-text{
+    font-size:34px;
+  }
+
+}
